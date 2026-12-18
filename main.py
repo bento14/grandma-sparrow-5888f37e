@@ -1,16 +1,18 @@
 """Write the grandma one-liner text to /output/entry.txt.
 
-Second editing pass (copywriter 5-pass): cut "Dear," / "this
-morning" / "went and" (throat-clearing), kept "good" before
-Tupperware (the grandma tell; dropping it was tested and
-rejected), revenge prop lands last before the sign-off that
-marks her typing. 118 -> 91 chars; gate is UTF-8 1-120 chars.
+Second editing pass (copywriter 5-pass): cut "this evening"
+and "extra" (throat-clearing), kept the quoted wine/when typo
+so it reads in one pass, kept twelve/six as concrete stakes,
+and left the chair errand last before the sign-off that marks
+her typing. 132 -> 119 chars; gate is UTF-8 1-120 chars.
+See CANDIDATES.md for the 25 candidates and the gate vs v1.
 """
 import os
 
-SETUP = "Your grandpa hid my glasses again, so I hid his teeth "
-REVEAL = "in the good Tupperware. Love, Grandma"
-ENTRY = SETUP + REVEAL
+SETUP = 'Dear, I texted the church group "wine?" instead of "when?" '
+CONSEQUENCE = "Twelve ladies are coming at six. "
+ERRAND = "Bring chairs. Love, Grandma"
+ENTRY = SETUP + CONSEQUENCE + ERRAND
 
 
 def validate(text: str) -> str:
