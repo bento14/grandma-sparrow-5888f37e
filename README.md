@@ -1,4 +1,4 @@
-# Grandma's Funniest One-Liner — Teeth in the Good Tupperware
+# Grandma's Funniest One-Liner — Wine Instead of When
 
 One line: the funniest text a grandma would send, entered in the
 make.fun bounty
